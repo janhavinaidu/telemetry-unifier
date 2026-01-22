@@ -1,0 +1,9 @@
+{
+  "deviceId": "dev-101",
+  "name": "heart_rate",
+  "time": "2023-11-14T22:13:20.123Z",
+  "data": {
+    "bpm": 92,
+    "quality": "good"
+  }
+}

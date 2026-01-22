@@ -1,0 +1,9 @@
+{
+  "device_id": "dev-101",
+  "event": "heart_rate",
+  "timestamp": 1700000000123,
+  "telemetry": {
+    "bpm": 92,
+    "quality": "good"
+  }
+}
